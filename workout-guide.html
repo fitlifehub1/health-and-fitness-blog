@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ultimate 20-Minute HIIT Routine | FitLife Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .layout-split { display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; max-width: 1200px; margin: 4rem auto; padding: 0 2rem; }
+        .article-body p { font-size: 1.1rem; line-height: 1.7; margin-bottom: 1.5rem; color: var(--text-main); }
+        .sidebar { background: var(--white); padding: 2rem; border-radius: var(--border-radius); box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); height: fit-content; }
+        .timer-box { background: var(--secondary-color); color: var(--white); padding: 2.5rem; border-radius: var(--border-radius); text-align: center; margin-top: 3rem; }
+        .timer-display { font-size: 3.5rem; font-weight: 800; font-family: monospace; color: var(--accent-color); margin: 1rem 0; }
+        .timer-btn { background: var(--white); color: var(--secondary-color); border: none; padding: 0.6rem 1.5rem; border-radius: 4px; font-weight: bold; cursor: pointer; transition: var(--transition); margin: 0 0.25rem; }
+        .timer-btn:hover { background: var(--accent-color); color: var(--white); }
+        @media(max-width: 768px) { .layout-split { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <!-- Main Navigation Bar -->
+    <nav>
+        <div class="logo">FitLife Hub</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="layout-split">
+        <main>
+            <article class="article-body">
+                <span class="category-badge" style="background: #e0f2fe; color: #0369a1; display: inline-block; padding: 0.2rem 0.6rem; border-radius: 4px; font-weight: bold; font-size: 0.8rem; margin-bottom: 0.5rem; text-transform: uppercase;">Workouts</span>
+                <h1 style="font-size: 2.8rem; line-height: 1.2; color: var(--secondary-color); margin-bottom: 0.5rem;">The Ultimate 20-Minute HIIT Routine</h1>
+                <p style="color: var(--text-light); margin-bottom: 2.5rem;">Written by Coach Nav • Published June 21, 2026 • 5 Min Read</p>
+                
+                <img src="https://picsum.photos" alt="HIIT Training" style="width: 100%; border-radius: var(--border-radius); margin-bottom: 2rem; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+                
+                <p>High-Intensity Interval Training (HIIT) is the most efficient way to maintain cardiovascular health and spike your metabolic rate when you are short on time.</p>
+                <p>This routine designed by Coach Nav uses a 45-second high-intensity effort cycle followed by 15 seconds of deep breathing rest. Repeat this cycle across 4 distinct movements—jumping jacks, pushups, bodyweight squats, and mountain climbers—for 5 total rounds.</p>
+            </article>
+
+            <!-- Interactive HIIT Workout Stopwatch Component -->
+            <section class="timer-box">
+                <h3>Coach Nav's HIIT Interval Timer</h3>
+                <p style="opacity: 0.8; font-size: 0.95rem;">Set your intervals: 45s Work / 15s Rest</p>
+                <div id="timer-status" style="font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-top: 1rem;">Ready to Train</div>
+                <div id="timer-clock" class="timer-display">45</div>
+                <div>
+                    <button id="timer-start" class="timer-btn">Start Interval</button>
+                    <button id="timer-pause" class="timer-btn">Pause</button>
+                    <button id="timer-reset" class="timer-btn">Reset</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Sidebar Component -->
+        <aside class="sidebar">
+            <h4 style="margin-bottom: 1rem; border-bottom: 2px solid var(--primary-color); padding-bottom: 0.5rem; color: var(--secondary-color);">Related Resources</h4>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
+                <li><a href="nutrition-guide.html" style="text-decoration:none; color: var(--text-main);">🍏 Top 10 High-Protein Meal Prep Layouts</a></li>
+                <li><a href="weight-loss-guide.html" style="text-decoration:none; color: var(--text-main);">🔥 Sustainable Fat Loss Architecture</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <!-- High-Contrast Footer System -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>FitLife Hub</h4>
+                <p>Factual, evidence-based training and wellness solutions built to scale health performance metrics.</p>
+            </div>
+            <div>
+                <h4>Legal Protection</h4>
+                <p><a href="privacy-policy.html">Privacy Policy</a></p>
+                <p><a href="affiliate-disclosure.html">Affiliate Disclosure</a></p>
+            </div>
+            <div>
+                <h4>Connect Safely</h4>
+                <p>𝕏 • Instagram • YouTube</p>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            &copy; 2026 FitLife Hub. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Connected Shared Global Interactions Engine -->
+    <script src="main.js"></script>
+</body>
+</html>

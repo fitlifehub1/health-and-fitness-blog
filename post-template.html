@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article Title Template | FitLife Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Contextual inline grid patch explicit to asymmetric split viewports */
+        .layout-split {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+        .disclosure-box {
+            background: #f1f5f9;
+            border-left: 4px solid var(--accent-color);
+            padding: 1rem;
+            margin-bottom: 2rem;
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+        .sidebar {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            height: fit-content;
+        }
+        @media(max-width: 768px) { .layout-split { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">FitLife Hub</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="layout-split">
+        <!-- Main Content Area -->
+        <main>
+            <!-- Affiliate Disclosure Box Component -->
+            <div class="disclosure-box">
+                <strong>Affiliate Transparency Notice:</strong> Links below track metrics via standard referral pathways. If you use them to purchase gear, we earn a micro-commission at zero supplemental cost to you.
+            </div>
+
+            <article>
+                <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem;">How To Optimize Your Ketogenic Training Windows</h1>
+                <p style="color: var(--text-light); margin-bottom: 2rem;">Published June 22, 2026 • 6 Min Read</p>
+                <img src="https://picsum.photos" alt="Ketogenic Training" style="width:100%; border-radius:8px; margin-bottom:2rem;">
+                <p style="margin-bottom: 1.5rem;">Body text content goes here. This layout is structured to hold clean technical paragraphs exploring physical training strategies and exercise science breakthroughs.</p>
+            </article>
+
+            <!-- Recommended Partner Gear Target Segment -->
+            <section style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid #e2e8f0;">
+                <h3 style="margin-bottom: 1.5rem;">Recommended Gym Gear Used In This Guide</h3>
+                <!-- Test links to see the main.js affiliate module modify the parameters live! -->
+                <p>👉 <a href="https://amazon.com" style="color: var(--primary-color); font-weight: bold;">Professional Grade High-Density Yoga Mat</a></p>
+            </section>
+        </main>
+
+        <!-- Dynamic Context Sidebar Component -->
+        <aside class="sidebar">
+            <h4 style="margin-bottom: 1rem; border-bottom: 2px solid var(--primary-color); padding-bottom: 0.5rem;">Related Articles</h4>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
+                <li><a href="#" style="text-decoration:none; color: var(--text-main);">• 5 Hydration Metrics to Track</a></li>
+                <li><a href="#" style="text-decoration:none; color: var(--text-main);">• Pre-Workout vs Post-Workout Eating</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High-Protein Meal Prep Layouts | FitLife Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .layout-split { display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; max-width: 1200px; margin: 4rem auto; padding: 0 2rem; }
+        .disclosure-box { background: #f1f5f9; border-left: 4px solid var(--accent-color); padding: 1.2rem; margin-bottom: 2rem; border-radius: 0 var(--border-radius) var(--border-radius) 0; font-size: 0.9rem; color: var(--text-light); }
+        body.dark-theme .disclosure-box { background: #334155; color: var(--text-light); }
+        .article-body p { font-size: 1.1rem; line-height: 1.7; margin-bottom: 1.5rem; color: var(--text-main); }
+        .sidebar { background: var(--white); padding: 2rem; border-radius: var(--border-radius); box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); height: fit-content; }
+        .product-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: var(--border-radius); padding: 1.5rem; margin-top: 3rem; }
+        body.dark-theme .product-box { background: #334155; border-color: #475569; }
+        @media(max-width: 768px) { .layout-split { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">FitLife Hub</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="layout-split">
+        <main>
+            <div class="disclosure-box">
+                <strong>Affiliate Transparency Notice:</strong> Links below include tracking codes. If you purchase through them, Coach Nav earns a small referral commission at no extra cost to you.
+            </div>
+
+            <article class="article-body">
+                <span class="category-badge" style="background: #ccfbf1; color: var(--primary-color); display: inline-block; padding: 0.2rem 0.6rem; border-radius: 4px; font-weight: bold; font-size: 0.8rem; margin-bottom: 0.5rem; text-transform: uppercase;">Nutrition</span>
+                <h1 style="font-size: 2.8rem; line-height: 1.2; color: var(--secondary-color); margin-bottom: 0.5rem;">Top 10 High-Protein Meal Prep Layouts</h1>
+                <p style="color: var(--text-light); margin-bottom: 2.5rem;">Written by Coach Nav • Published June 20, 2026 • 4 Min Read</p>
+                
+                <img src="https://picsum.photos" alt="Meal Prep Containers" style="width: 100%; border-radius: var(--border-radius); margin-bottom: 2rem; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+                
+                <p>Consistency is the secret to hitting your nutritional goals. When you don't map out your meals ahead of time, it is incredibly easy to fall back on fast food choices during a busy workweek.</p>
+                <p>Coach Nav recommends grouping your protein prep around versatile, lean options like chicken breast, extra-lean beef, or extra-firm tofu. Pre-weighing and storing your protein portions on Sunday ensures your muscles stay fueled for optimal recovery without extra cooking stress.</p>
+            </article>
+
+            <!-- Interactive Macro Target Splitter Widget -->
+            <section class="calorie-tool-box" style="margin-top: 3rem;">
+                <h3 style="color: var(--secondary-color); margin-bottom: 0.5rem; text-align: center;">Coach Nav's Target Macro Splitter</h3>
+                <p style="color: var(--text-light); text-align: center; margin-bottom: 2rem; font-size: 0.95rem;">Enter your target calories and select your performance roadmap to see your daily macronutrient grams split instantly.</p>
+                
+                <form id="macro-splitter-form" novalidate>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
+                        <div class="form-group">
+                            <label for="split-calories">Daily Calorie Target</label>
+                            <input type="number" id="split-calories" placeholder="e.g., 2000" required min="1000" max="10000" value="2000">
+                        </div>
+                        <div class="form-group">
+                            <label for="split-goal">Coaching Goal Roadmap</label>
+                            <select id="split-goal" style="width: 100%; padding: 0.8rem; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 1rem; background: var(--white);">
+                                <option value="hypertrophy">Muscle Hypertrophy (High Protein/Carbs)</option>
+                                <option value="balanced">Balanced Performance (40/30/30 Velocity)</option>
+                                <option value="fat-loss">Aggressive Fat Loss (Low Carbohydrate Fuel)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit">Calculate Target Grams</button>
+                </form>
+
+                <!-- Dynamic Macro Output Display -->
+                <div id="splitter-result-box" style="display: none; margin-top: 2.5rem; padding: 2rem; background: rgba(0,0,0,0.02); border-radius: var(--border-radius); border-left: 4px solid var(--primary-color);">
+                    <h4 id="splitter-result-title" style="text-align: center; margin-bottom: 1.5rem; color: var(--secondary-color);">Calculated Target Splits</h4>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; text-align: center;">
+                        <div style="padding: 0.75rem 0.25rem; background: var(--white); border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                            <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--text-light); font-weight: bold;">Protein Grams</span>
+                            <div style="font-size: 1.5rem; font-weight: 800; color: var(--primary-color); margin-top: 0.25rem;"><span id="split-res-p">0</span>g</div>
+                        </div>
+                        <div style="padding: 0.75rem 0.25rem; background: var(--white); border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                            <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--text-light); font-weight: bold;">Carb Grams</span>
+                            <div style="font-size: 1.5rem; font-weight: 800; color: #3b82f6; margin-top: 0.25rem;"><span id="split-res-c">0</span>g</div>
+                        </div>
+                        <div style="padding: 0.75rem 0.25rem; background: var(--white); border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                            <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--text-light); font-weight: bold;">Fat Grams</span>
+                            <div style="font-size: 1.5rem; font-weight: 800; color: #f59e0b; margin-top: 0.25rem;"><span id="split-res-f">0</span>g</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="product-box">
+                <h3 style="color: var(--secondary-color); margin-bottom: 1rem;">Coach Nav's Recommended Kitchen Tools</h3>
+                <p style="margin-bottom: 1rem; color: var(--text-light); font-size: 0.95rem;">Keep your meals fresh and portions accurate with this high-quality kitchen gear:</p>
+                <p>👉 <a href="https://amazon.com" style="color: var(--primary-color); font-weight: bold; text-decoration: none;">Leakproof Glass Meal Prep Storage Containers (10-Pack)</a></p>
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <h4 style="margin-bottom: 1rem; border-bottom: 2px solid var(--primary-color); padding-bottom: 0.5rem; color: var(--secondary-color);">Related Resources</h4>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
+                <li><a href="weight-loss-guide.html" style="text-decoration:none; color: var(--text-main);">🔥 Sustainable Fat Loss Architecture</a></li>
+                <li><a href="about.html" style="text-decoration:none; color: var(--text-main);">📊 Compute Your Baseline BMI</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>FitLife Hub</h4>
+                <p>Factual, evidence-based training and wellness solutions built to scale health performance metrics.</p>
+            </div>
+            <div>
+                <h4>Legal Protection</h4>
+                <p><a href="privacy-policy.html">Privacy Policy</a></p>
+                <p><a href="affiliate-disclosure.html">Affiliate Disclosure</a></p>
+            </div>
+            <div>
+                <h4>Connect Safely</h4>
+                <p>𝕏 • Instagram • YouTube</p>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            &copy; 2026 FitLife Hub. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

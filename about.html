@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Coach Nav | FitLife Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Main Navigation Bar -->
+    <nav>
+        <div class="logo">FitLife Hub</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Personalized Profile Layout Segment -->
+    <main class="about-container">
+        <div class="about-profile">
+            <img src="https://picsum.photos" alt="Coach Nav Headshot">
+            <h2>Coach Nav</h2>
+            <p>Elite Health & Fitness Coach</p>
+        </div>
+
+        <div class="about-bio">
+            <p>Welcome! I'm <strong>Coach Nav</strong>. My mission is to strip away the confusion from fitness and provide you with actionable, science-backed pathways to transform your health.</p>
+            <p>Whether you want to build lean athletic functional strength, optimize your daily nutrition, or reclaim mental clarity, I design performance metrics engineered to fit your demanding lifestyle.</p>
+            <p>Use my custom health tracking metrics below to check your baseline composition numbers instantly!</p>
+        </div>
+    </main>
+
+    <!-- Interactive Multi-Unit BMI Meter Tool Container -->
+    <section class="tool-section">
+        <div class="tool-card">
+            <h2>Instant BMI Health Calculator</h2>
+            <p style="color: var(--text-light); margin-bottom: 1.5rem; text-align: center;">Select your unit system and input your height and weight numbers.</p>
+            
+            <div class="unit-toggle-container">
+                <button type="button" class="unit-toggle-btn active" data-unit="metric">Metric (kg/cm)</button>
+                <button type="button" class="unit-toggle-btn" data-unit="imperial">Imperial (lbs/ft/in)</button>
+            </div>
+
+            <form id="bmi-form" novalidate>
+                <div id="bmi-inputs-wrapper" class="tool-form-grid">
+                    <div class="form-group">
+                        <label for="bmi-weight">Weight (kg)</label>
+                        <input type="number" id="bmi-weight" placeholder="e.g., 70" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bmi-height">Height (cm)</label>
+                        <input type="number" id="bmi-height" placeholder="e.g., 175" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit" style="margin-top: 1rem;">Compute Health Metrics</button>
+            </form>
+
+            <div id="bmi-result-box" class="bmi-result-hidden">
+                <div class="bmi-score-display">Your BMI: <span id="bmi-value">0.0</span></div>
+                <div id="bmi-status" class="bmi-status-badge">Normal Weight</div>
+                <p id="bmi-advice">Your parameters sit comfortably inside normal biological zones.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Moved: Training Volume Meter Tool Section -->
+    <section class="tool-section" style="padding-top: 0;">
+        <div class="tool-card">
+            <h2>Coach Nav's Training Volume Meter</h2>
+            <p style="color: var(--text-light); text-align: center; margin-bottom: 2rem; font-size: 0.95rem;">Calculate your total lifted training volume per exercise to systematically track your progressive overload changes.</p>
+            
+            <form id="volume-form" novalidate>
+                <div class="tool-form-grid" style="margin-bottom: 1.5rem;">
+                    <div class="form-group">
+                        <label for="vol-sets">Total Sets</label>
+                        <input type="number" id="vol-sets" placeholder="e.g., 4" required min="1">
+                    </div>
+                    <div class="form-group">
+                        <label for="vol-reps">Reps Per Set</label>
+                        <input type="number" id="vol-reps" placeholder="e.g., 10" required min="1">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="vol-weight">Load Weight (kg)</label>
+                    <input type="number" id="vol-weight" placeholder="e.g., 60" required min="0">
+                </div>
+                <button type="submit" class="btn-submit">Compute Accumulated Volume</button>
+            </form>
+
+            <!-- Dynamic Results Presentation Box -->
+            <div id="volume-result-box" style="display: none; margin-top: 2rem; padding: 1.5rem; background: rgba(0,0,0,0.02); border-radius: var(--border-radius); border-left: 4px solid var(--accent-color); text-align: center;">
+                <span style="font-size: 0.85rem; text-transform: uppercase; color: var(--text-light); font-weight: bold; letter-spacing: 0.5px;">Total Lifted Session Volume</span>
+                <div style="font-size: 2.2rem; font-weight: 800; color: var(--accent-color); margin: 0.25rem 0;"><span id="volume-val">0</span> kg</div>
+                <p id="volume-feedback" style="font-size: 0.95rem; color: var(--text-main); font-style: italic; margin-top: 0.5rem;">Fill out fields to unlock performance metrics.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- High-Contrast Footer System -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>FitLife Hub</h4>
+                <p>Factual, evidence-based training and wellness solutions built to scale health performance metrics.</p>
+            </div>
+            <div>
+                <h4>Legal Protection</h4>
+                <p><a href="privacy-policy.html">Privacy Policy</a></p>
+                <p><a href="affiliate-disclosure.html">Affiliate Disclosure</a></p>
+            </div>
+            <div>
+                <h4>Connect Safely</h4>
+                <p>𝕏 • Instagram • YouTube</p>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            &copy; 2026 FitLife Hub. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Connected Shared Global Interactions Engine -->
+    <script src="main.js"></script>
+</body>
+</html>
